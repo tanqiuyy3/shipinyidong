@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tanqiuyy3.github.io/shipinyidong/sitemap.xml
